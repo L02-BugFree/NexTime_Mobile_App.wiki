@@ -46,7 +46,7 @@ Please navigate to the specific sections of our documentation using the links be
 
 [[Business Model Canvas]] - Strategic value proposition.
 
-[[MVP Features]] - Feature prioritization and definition. (Coming soon)
+[[MVP Features]] - Feature prioritization and definition.
 
 [[User Flows]] - Visual interaction diagrams. (Coming soon)
 
