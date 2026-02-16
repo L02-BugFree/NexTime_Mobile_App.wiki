@@ -2,7 +2,7 @@
 
 The Minimum Viable Product (MVP) for NexTime focuses on solving the two most critical pain points: identifying common free time and automating post-event accountability.
 
-## 4.1 MVP Feature List & Justification
+## 4.1 MVP Feature List & Justification:
 
 | Feature | Description | Why it is Critical? |
 | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ The Minimum Viable Product (MVP) for NexTime focuses on solving the two most cri
 
 ---
 
-## 4.2 Impact-Effort Matrix
+## 4.2 Impact-Effort Matrix:
 
 To prioritize development, we categorize these features into a 2x2 matrix based on their Impact (Value to user) and Effort (Development complexity).
 
@@ -26,7 +26,7 @@ To prioritize development, we categorize these features into a 2x2 matrix based 
 
 ---
 
-## 4.3 MVP Justification (Why these features for the first release?)
+## 4.3 MVP Justification: (Why these features for the first release?)
 
 The selected MVP features are prioritized based on the High Impact quadrants:
 
