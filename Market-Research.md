@@ -4,7 +4,7 @@ We conducted an analysis of five common messaging platforms in Vietnam to unders
 
 ---
 
-## 1. Competitor Analysis (Key Strengths):
+## 2.1 Competitor Analysis (Key Strengths):
 
 | Application | Market Position & Key Strengths |
 | :--- | :--- |
@@ -16,7 +16,7 @@ We conducted an analysis of five common messaging platforms in Vietnam to unders
 
 ---
 
-## 2. Market Gaps & Insights:
+## 2.2 Market Gaps & Insights:
 
 ### The "Efficiency Gap"
 Despite the strengths listed above, all five platforms share a common limitation regarding structured group coordination:
