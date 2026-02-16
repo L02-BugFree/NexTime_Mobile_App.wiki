@@ -44,7 +44,7 @@ Please navigate to the specific sections of our documentation using the links be
 
 [[Market Research]] - Competitor analysis and market gap identification.
 
-[[Business Model Canvas]] - Strategic value proposition. (Coming soon)
+[[Business Model Canvas]] - Strategic value proposition.
 
 [[MVP Features]] - Feature prioritization and definition. (Coming soon)
 
