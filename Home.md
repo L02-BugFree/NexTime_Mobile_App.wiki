@@ -20,15 +20,15 @@ Our mission is to transform chaotic chat threads into clear, actionable plans th
 
 Group Name: L02-BugFree
 
-Project Manager: Nguyen Hao Khang - Leader
+Project Manager: Nguyen Hao Khang - Leader (khang.nguyen720005@hcmut.edu.vn)
 
 Members:
 
-Member 2: [Name]
+Member 2: Nguyen Phan Quoc Anh
 
-Member 3: [Name]
+Member 3: Nguyen Phan Viet Anh
 
-Member 4: [Name]
+Member 4: Nguyen Khanh Trinh
 
 Member 5: [Name]
 
@@ -48,7 +48,7 @@ Please navigate to the specific sections of our documentation using the links be
 
 [[MVP Features]] - Feature prioritization and definition.
 
-[[User Flows]] - Visual interaction diagrams. (Coming soon)
+[[User Flows]] - Visual interaction diagrams.
 
 ## II. Phase 2: Design & Prototyping
 
